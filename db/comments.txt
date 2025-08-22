@@ -1,0 +1,15 @@
+CREATE TABLE `comments`(
+`sku` varchar(255) DEFAULT NULL,
+`nickname` varchar(225) DEFAULT NULL,
+`creation_time` varchar(225) DEFAULT NULL,
+`content` varchar(2250) DEFAULT NULL,
+`useful_vote_count` varchar(225) DEFAULT NULL,
+`reply_count` varchar(225) DEFAULT NULL,
+`score` varchar(225) DEFAULT NULL,
+`plus_available` varchar(225) DEFAULT NULL,
+`image_count` varchar(225) DEFAULT NULL,
+`video` varchar(225) DEFAULT NULL,
+`after_user_comment_count` varchar(2250) DEFAULT NULL,
+`after_user_comment_created` varchar(225) DEFAULT NULL,
+`data_save_time` timestamp DEFAULT CURRENT_TIMESTAMP
+)

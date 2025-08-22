@@ -1,0 +1,6 @@
+CREATE TABLE `comment_tags`(
+`sku` varchar(225) DEFAULT NULL,
+`tag` varchar(255) DEFAULT NULL,
+`count` varchar(255) DEFAULT NULL,
+`data_save_time` timestamp DEFAULT CURRENT_TIMESTAMP
+)

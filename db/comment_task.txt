@@ -1,0 +1,7 @@
+CREATE TABLE `comment_task`(
+`sku` varchar(225) DEFAULT NULL,
+`page` INT DEFAULT 0,
+`comment_retry_time` BIGINT DEFAULT 0, 
+`comment_retrys` INT DEFAULT 0,
+`data_save_time` timestamp DEFAULT CURRENT_TIMESTAMP
+)

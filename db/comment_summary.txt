@@ -1,0 +1,11 @@
+CREATE TABLE `comment_summary` (
+`sku` varchar(225) ,	/*商家名称*/
+`comment_count` varchar(255) DEFAULT NULL,
+`show_count` varchar(255) DEFAULT NULL,
+`video_count` varchar(255) DEFAULT NULL,
+`after_count` varchar(255) DEFAULT NULL,
+`good_count` varchar(255) DEFAULT NULL,
+`general_count` varchar(255) DEFAULT NULL,
+`poor_count` varchar(255) DEFAULT NULL,
+`data_save_time` timestamp DEFAULT CURRENT_TIMESTAMP
+)

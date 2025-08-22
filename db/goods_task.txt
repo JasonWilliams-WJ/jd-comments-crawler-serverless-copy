@@ -1,0 +1,10 @@
+CREATE TABLE `goods_task` (
+`title` varchar(225) DEFAULT NULL,		/*记录商品的名字*/
+`price` decimal(8,2) DEFAULT NULL,	/*记录商品价格*/
+`sku` varchar(225) ,		/*记录商品sku作为逐渐，如果出现了重复情况要取消录入*/
+`kind` varchar(225) DEFAULT NULL,		/*记录商品的分类*/
+`tags_retry_time` BIGINT DEFAULT 0,
+`tags_retrys` INT DEFAULT 0,
+`data_save_time` timestamp DEFAULT CURRENT_TIMESTAMP,
+primary key (`sku`)
+) 

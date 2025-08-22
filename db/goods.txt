@@ -1,0 +1,20 @@
+CREATE TABLE `goods` (
+`sku` varchar(225) ,	
+`title` varchar(225) DEFAULT NULL,		/*记录商品的名字*/
+`price` decimal(8,2) DEFAULT NULL,		/*记录商品价格*/
+`kind` varchar(225) DEFAULT NULL,		/*记录商品的分类*/
+`shopname` varchar(225) DEFAULT NULL,		/*商家名称*/
+`shophref` varchar(225) DEFAULT NULL,		/*商家地址*/
+`desc_sor` varchar(225) DEFAULT NULL,		/*商品规格包装*/
+`choose_attrs` varchar(225) DEFAULT NULL,		/*可选择的商品种类*/
+`info` varchar(225) DEFAULT NULL,		/*商品简介*/
+`comment_count` varchar(255) DEFAULT NULL,
+`show_count` varchar(255) DEFAULT NULL,
+`video_count` varchar(255) DEFAULT NULL,
+`after_count` varchar(255) DEFAULT NULL,
+`good_count` varchar(255) DEFAULT NULL,
+`general_count` varchar(255) DEFAULT NULL,
+`poor_count` varchar(255) DEFAULT NULL,
+`maxpage`  int DEFAULT NULL,
+`data_save_time` timestamp DEFAULT CURRENT_TIMESTAMP
+) 

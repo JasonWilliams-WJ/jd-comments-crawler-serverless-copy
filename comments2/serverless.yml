@@ -1,0 +1,23 @@
+component: scf
+name: JD-comments1919810
+inputs:
+  name: ${app}-${name}-${stage}
+  src: ./
+  handler: index.main
+  runtime: Python3.6
+  region: ${env:REGION}
+  memorySize: 64
+  events: 
+    - timer:
+        parameters:
+          qualifier: $DEFAULT 
+          cronExpression: '0 */10 * * * * *' 
+          enable: ${env:TIMER_ENABLE}
+  environment:
+    variables:
+      DB_HOST: ${env:DB_HOST}
+      DB_PORT: ${env:DB_PORT}
+      DB_USER: ${env:DB_USER}
+      DB_PASSWORD: ${env:DB_PASSWORD}
+      DB_NAME: ${env:DB_NAME}
+      STAGE: ${env:STAGE}
